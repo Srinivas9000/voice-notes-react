@@ -1,0 +1,113 @@
+body {
+  font-family: 'Times New Roman', Times, serif, sans-serif;
+  background: hwb(210 58% 5%);
+}
+
+.app {
+  max-width: 600px;
+  margin: 40px auto;
+  background: hsl(0, 2%, 89%);
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.recorder {
+  margin-bottom: 20px;
+}
+
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.start {
+  background: #4caf50;
+  color: white;
+}
+
+.stop {
+  background: #f44336;
+  color: white;
+}
+
+.delete {
+  background: #ff5252;
+  color: white;
+  margin-top: 10px;
+  border-radius: 10px;
+}
+
+.notes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.note-card {
+  background: hsl(198, 69%, 81%);
+  padding: 5px;
+  border-radius: 8px;
+}
+
+.empty {
+  color: gray;
+}
+.rename-input {
+  padding: 8px;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.rename {
+  background: hwb(36 39% 5%);
+  color: white;
+  padding: 10px;  border-radius: 6px;
+  border-radius: 10px;
+}
+
+.download {
+  background: #2196f3;
+  color: white;
+  padding: 10px;  border-radius: 6px;
+  border-radius: 10px;
+}
+
+.save {
+  background: #4caf50;
+  color: white;
+  padding: 10px;  border-radius: 6px;
+  border-radius: 10px;
+}
+.title-card {
+  margin-bottom: 12px;
+}
+
+.title-card input {
+  width: 26%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+.timer {
+  margin-top: 10px;
+  font-size: 18px;
+  color: #f44336;
+  font-weight: bold;
+}
