@@ -1,8 +1,17 @@
 import React, { useState } from "react";
+import hljs from "highlight.js";
+import "highlight.js/styles/github.css";
+import { useEffect } from "react";
 
 function WriteNote({ addTextNote }) {
   const [title, setTitle] = useState("");
   const [content, setContent] = useState("");
+
+  useEffect(() => {
+    document.querySelectorAll("pre code").forEach((block) => {
+      hljs.highlightAuto(block.textContent);
+    });
+  }, []);
 
   const handleAdd = () => {
     if (!title || !content) return;
