@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/my-react-app/static/css/main.8e2868b4.css",
+    "main.js": "/my-react-app/static/js/main.aaa695e6.js",
+    "index.html": "/my-react-app/index.html",
+    "main.8e2868b4.css.map": "/my-react-app/static/css/main.8e2868b4.css.map",
+    "main.aaa695e6.js.map": "/my-react-app/static/js/main.aaa695e6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8e2868b4.css",
+    "static/js/main.aaa695e6.js"
+  ]
+}
